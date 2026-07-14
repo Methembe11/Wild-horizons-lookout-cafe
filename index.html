@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Lookout Cafe | Victoria Falls</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <header class="hero" id="home">
+        <img src="images/The Lookout Cafe.jpg" alt="Victoria Falls View" class="hero-bg-img">
+        <nav class="navbar">
+            <div class="logo">THE LOOKOUT CAFE</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#experiences">Experiences</a></li>
+                <li><a href="#adventures">Adventures</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="btn-book" onclick="openBookingModal()">Book a Table</button>
+            <button class="hamburger" id="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+        <div class="hero-content">
+            <h3>DINE ON THE EDGE OF</h3>
+            <h1>VICTORIA FALLS</h1>
+            <p>Breathtaking views. Exceptional food. Unforgettable experiences.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary"><i class="fa-solid fa-calendar-days"></i> Book a Table</button>
+                <button class="btn-secondary"><i class="fa-solid fa-utensils"></i> View Menu</button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><i class="fa-solid fa-star"></i> 4.5/5 on TripAdvisor</div>
+                <div class="stat"><i class="fa-solid fa-users"></i> 10,000+ Visitors Served</div>
+                <div class="stat"><i class="fa-solid fa-location-dot"></i> Best Scenic Dining</div>
+            </div>
+        </div>
+        <a href="wa.me" class="whatsapp-float" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+        </a>
+    </header>
+
+    <!-- WHY VISIT SECTION -->
+    <section class="why-visit">
+        <h2>Why Visit The Lookout Cafe?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fa-solid fa-mountain-sun"></i>
+                <h3>Panoramic Views</h3>
+                <p>Stunning views of the Batoka Gorge & Victoria Falls Bridge.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-champagne-glasses"></i>
+                <h3>Sunset Dining</h3>
+                <p>Magical sunsets, signature cocktails & great vibes.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-person-hiking"></i>
+                <h3>Adventure Hub</h3>
+                <p>Home to Zipline, Gorge Swing & more activities.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-camera"></i>
+                <h3>Perfect Moments</h3>
+                <p>Instagram-worthy spots for memories that last a lifetime.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-heart"></i>
+                <h3>For Everyone</h3>
+                <p>Couples, families, friends & solo travelers welcome.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCES SECTION -->
+    <section class="experiences" id="experiences">
+        <h2>Our Experiences</h2>
+        <div class="cards-grid">
+            <div class="experience-card">
+                <div class="card-img-container">
+                    <img src="images/Sunset Brew.jpg" alt="Sunset Dinner" class="card-img" loading="lazy">
+                </div>
+                <div class="card-body">
+                    <h3>Sunset Dinner Experience</h3>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> Reserved cliffside seating</li>
+                        <li><i class="fa-solid fa-check"></i> 3-course dinner</li>
+                        <li><i class="fa-solid fa-check"></i> Sunset cocktail</li>
+                    </ul>
+                    <div class="price">$75 <span>per person</span></div>
+                </div>
+            </div>
+            <div class="experience-card">
+                <div class="card-img-container">
+                    <img src="images/Jet Boat.jpg" alt="Adventure Package" class="card-img" loading="lazy">
+                </div>
+                <div class="card-body">
+                    <h3>Adventure + Lunch Package</h3>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> Vic Falls Bridge Zipline</li>
+                        <li><i class="fa-solid fa-check"></i> Gorge Swing</li>
+                        <li><i class="fa-solid fa-check"></i> Lunch at Lookout Cafe</li>
+                    </ul>
+                    <div class="price">$120 <span>per person</span></div>
+                </div>
+            </div>
+            <div class="experience-card">
+                <div class="card-img-container">
+                    <img src="images/romantic.jpg" alt="Romantic Proposal" class="card-img" loading="lazy">
+                </div>
+                <div class="card-body">
+                    <h3>Romantic Proposal Package</h3>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> Private deck table</li>
+                        <li><i class="fa-solid fa-check"></i> Champagne</li>
+                        <li><i class="fa-solid fa-check"></i> Photographer & dessert platter</li>
+                    </ul>
+                    <div class="price">$250 <span>per package</span></div>
+                </div>
+            </div>
+        </div>
+        <button class="btn-outline-dark">View All Experiences</button>
+    </section>
+
+    <!-- MENU PREVIEW SECTION -->
+    <section class="menu-preview" id="menu">
+        <h2>Menu Preview</h2>
+        <div class="menu-container">
+            <div class="menu-side-img-container">
+                <img src="images/menu side1.jpg" alt="Menu item" class="menu-side-img" loading="lazy">
+            </div>
+            <div class="menu-content">
+                <div class="menu-column">
+                    <h3><i class="fa-solid fa-bowl-food"></i> Starters</h3>
+                    <ul>
+                        <li>Smoked Bream Mousse</li>
+                        <li>Beef Skewers</li>
+                        <li>Calamari</li>
+                        <li>Fresh Garden Salad</li>
+                    </ul>
+                </div>
+                <div class="menu-column">
+                    <h3><i class="fa-solid fa-utensils"></i> Mains</h3>
+                    <ul>
+                        <li>Grilled T-Bone Steak</li>
+                        <li>Victoria Falls Burger</li>
+                        <li>Pasta Primavera</li>
+                        <li>Zambezi Bream</li>
+                    </ul>
+                </div>
+                <div class="menu-column">
+                    <h3><i class="fa-solid fa-glass-water"></i> Drinks</h3>
+                    <ul>
+                        <li>Signature Cocktails</li>
+                        <li>Local Beers</li>
+                        <li>Fine Wines</li>
+                        <li>Soft Drinks & Juices</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="menu-side-img-container">
+                <img src="images/menu side2.jpg" alt="Cocktail" class="menu-side-img" loading="lazy">
+            </div>
+        </div>
+        <button class="btn-outline-gold">View Full Menu</button>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials" id="reviews">
+        <h2>What Our Guests Say</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p>"Best restaurant view I've ever seen."</p>
+                <div class="author">
+                    <div class="avatar">
+                        <img src="images/profile 1.jpg" alt="Sarah" loading="lazy">
+                    </div>
+                    <div>
+                        <h4>Sarah</h4>
+                        <span>United Kingdom</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p>"The sunset was absolutely unreal."</p>
+                <div class="author">
+                    <div class="avatar">
+                        <img src="images/profile pic2.png" alt="James" loading="lazy">
+                    </div>
+                    <div>
+                        <h4>James</h4>
+                        <span>South Africa</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p>"We did ziplining then had lunch - it was perfect!"</p>
+                <div class="author">
+                    <div class="avatar">
+                        <img src="images/profile pic3.png" alt="Linda" loading="lazy">
+                    </div>
+                    <div>
+                        <h4>Linda</h4>
+                        <span>USA</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="btn-outline-dark">Read More Reviews on TripAdvisor</button>
+    </section>
+
+    <!-- INSTAGRAM GALLERY SECTION -->
+    <section class="instagram-gallery" id="gallery">
+        <h2>#LookoutCafeMoments</h2>
+        <p>Tag us for a chance to be featured!</p>
+        <div class="insta-grid">
+            <div class="insta-img-container"><img src="images/The Lookout Cafe.jpg" alt="Instagram post" class="insta-img" loading="lazy"></div>
+            <div class="insta-img-container"><img src="images/instagram post2.jpg" alt="Instagram post" class="insta-img" loading="lazy"></div>
+            <div class="insta-img-container"><img src="images/instagram post3.jpg" alt="Instagram post" class="insta-img" loading="lazy"></div>
+            <div class="insta-img-container"><img src="images/instagram post4.jpg" alt="Instagram post" class="insta-img" loading="lazy"></div>
+            <div class="insta-img-container"><img src="images/Jet Boat.jpg" alt="Instagram post" class="insta-img" loading="lazy"></div>
+        </div>
+        <button class="btn-insta"><i class="fa-brands fa-instagram"></i> Follow Us on Instagram</button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>THE LOOKOUT CAFE</h3>
+                <p>Wild Horizons</p>
+                <p>Dine on the edge of adventure. Unforgettable views. Exceptional experiences.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-tripadvisor"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Visit Us</h3>
+                <p><i class="fa-solid fa-location-dot"></i> Wild Horizons, Victoria Falls, Zimbabwe</p>
+                <p><a href="#"><i class="fa-solid fa-map"></i> View on Google Maps</a></p>
+            </div>
+            <div class="footer-links">
+                <h3>Opening Hours</h3>
+                <p>Sunday - Thursday<br>10:00 AM - 9:00 PM</p>
+                <p>Friday - Saturday<br>10:00 AM - 10:00 PM</p>
+                <p><small>* Kitchen closes 30 mins before closing</small></p>
+            </div>
+            <div class="footer-links">
+                <h3>Contact</h3>
+                <p><i class="fa-solid fa-phone"></i> +263 83 284 7271</p>
+                <p><i class="fa-solid fa-envelope"></i> info@wildhorizons.co.za</p>
+                <p><i class="fa-solid fa-globe"></i> wildhorizons.co.za</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Menu</a></li>
+                    <li><a href="#">Experiences</a></li>
+                    <li><a href="#">Adventures</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">Reviews</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Lookout Cafe - Wild Horizons. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- BOOKING MODAL -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeBookingModal()">&times;</span>
+            <h2>Book Your Table</h2>
+            <form id="bookingForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <input type="date" required>
+                <select required>
+                    <option value="">Select Time</option>
+                    <option value="12:00">12:00 PM</option>
+                    <option value="13:00">1:00 PM</option>
+                    <option value="14:00">2:00 PM</option>
+                    <option value="18:00">6:00 PM</option>
+                    <option value="19:00">7:00 PM</option>
+                    <option value="20:00">8:00 PM</option>
+                </select>
+                <select required>
+                    <option value="">Number of Guests</option>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6+ Guests</option>
+                </select>
+                <textarea placeholder="Special Requests (optional)" rows="3"></textarea>
+                <button type="submit" class="btn-primary">Confirm Booking</button>
+            </form>
+        </div>
+    </div></body>
+</html>
